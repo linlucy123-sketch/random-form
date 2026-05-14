@@ -1,1 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>問卷分配中...</title>
 
+  <script>
+    const forms = [
+      "https://docs.google.com/forms/d/e/1FAIpQLScKpqD53oZmg44RO7_PfC___G89Cwh0xGtjXY4eLZpWVv-FuA/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSeRQssVy2vUoPoGP50kF2cbI-eVdchIsHnsSSGLCYw9ay2yMw/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSdh685-AhPGuxcx10dG7FfQHYrfJwt1ZC4LeqWzqFkswJ1eQA/viewform",
+      "https://docs.google.com/forms/d/e/1FAIpQLSfd7aHJ4JVkZfKTRCSUoNqdyN5omIQ0DzWzrepkdVYnZSf2gg/viewform"
+    ];
+
+    // 隨機選擇一份問卷
+    const randomIndex = Math.floor(Math.random() * forms.length);
+
+    // 跳轉
+    window.location.href = forms[randomIndex];
+  </script>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: #f7f7f7;
+    }
+
+    .box {
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h2>正在為您分配問卷...</h2>
+    <p>請稍候</p>
+  </div>
+</body>
+</html>
